@@ -2,7 +2,7 @@
 **Candidate Name:** Harshit Singh Bisht
 **Institution & Roll Identifier:** VIT Bhopal University | 23BCE11738
 **GitHub Repository Link:** https://github.com/Harshit252005/yubi-challenge
-**Target Commit Hash:** 52a53305417e801608de228d73037383723db69
+**Target Commit Hash:** af56dc8258a81139311fe090ca485a77a0fc1c37
 
 ### 1. Problem Definition
 Autonomous voice agents handling 100,000+ daily financial calls risk missing disclosures, leaking PII/PCI-DSS data, issuing coercive collection threats, promising guaranteed approvals, or capitulating to prompt injections. Relying exclusively on slow LLM judges for every call creates latency and cost bottlenecks. This framework enforces deterministic safety invariants across high-volume call streams with verifiable guarantees.
